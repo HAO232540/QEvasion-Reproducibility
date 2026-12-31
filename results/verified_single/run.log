@@ -1,0 +1,37 @@
+[2026-12-29 00:30:30] EDA start: train=(3448, 20), test=(308, 20)
+[2026-12-29 00:30:31] Audit saved. Key results: train.annotator1: missing=3448, empty=3448 | train.annotator2: missing=3448, empty=3448 | train.annotator3: missing=3448, empty=3448 | test.title: missing=308, empty=308
+[2026-12-29 00:30:56] EDA start: train=(3448, 20), test=(308, 20)
+[2026-12-29 00:30:57] Audit saved. Key results: train.annotator1: missing=3448, empty=3448 | train.annotator2: missing=3448, empty=3448 | train.annotator3: missing=3448, empty=3448 | test.title: missing=308, empty=308
+[2026-12-29 00:31:03] EDA done. Figures: fig1_label_distribution.png, fig2_length_by_class.png; group summary {'presidents': {'Donald J. Trump': 1325, 'Barack Obama': 1010, 'George W. Bush': 714, 'Joseph R. Biden': 399}, 'n_titles': 175, 'title_max': 1626, 'title_median': 7.0, 'title_top10': {"The President's News Conference": 1626, "The President's News Conference in Washington, D.C.": 117, "The President's News Conference in Hanoi, Vietnam": 72, "The President's News Conference on Sentosa Island, Singapore": 70, "The President's News Conference in Brussels, Belgium": 46, "The President's News Conference in New York City": 46, "The President's News Conference in Bedminster, New Jersey": 45, "The President's News Conference in Osaka, Japan": 45, "The President's News Conference in New Delhi, India": 36, "The President's News Conference With President Andrzej Duda of Poland": 35}, 'titles_lt5': 48}
+[2026-12-29 00:32:28] Majority: acc=0.6688, macroP=0.2229, macroR=0.3333, macroF1=0.2672, n_iteration=308
+[2026-12-29 00:32:28] CV folds by interview URL: [(2714, 734, 62), (2825, 623, 56), (2720, 728, 55), (2736, 712, 59), (2797, 651, 55)]
+[2026-12-29 00:32:30] TF-IDF ngram=1-1 fold0 feature dimension=10323
+[2026-12-29 00:32:46] TF-IDF ngram=1-2 fold0 feature dimension=60000
+[2026-12-29 00:35:58] Best group-CV config: {'ngram': '1-2', 'class_weight': 'balanced', 'C': 1.0, 'cv_macro_f1': 0.5068551802425675, 'cv_accuracy': 0.5797563805104409, 'cv_macro_precision': 0.5110490901249088, 'cv_macro_recall': 0.5044172306424172}; search_seconds=168.3
+[2026-12-29 00:35:58] TF-IDF best OOF: acc=0.5798, macroP=0.5110, macroR=0.5044, macroF1=0.5069, n_iteration=3448
+[2026-12-29 00:36:11] TF-IDF final test: acc=0.5292, macroP=0.4346, macroR=0.4497, macroF1=0.4403; lr_iter=52; seconds=10.45
+[2026-12-29 00:36:11] TF-IDF per-class F1: Clear Reply=0.2558, Ambivalent=0.6650, Clear Non-Reply=0.4000
+[2026-12-29 00:36:11] Environment: Python 3.12.14, scikit-learn 1.7.2, numpy 2.3.5, pandas 3.0.1, logical CPUs 8
+[2026-12-29 00:37:14] MiniLM loaded; max_seq_length=128; embedding_dim=384; load_seconds=1.3
+[2026-12-29 00:39:41] Encoded train/test independently: Xtrain=(3448, 1536), Xtest=(308, 1536), feature_dim=1536, encode_seconds=147.1
+[2026-12-29 00:40:09] Fixed-feature group CV best={'C': 0.1, 'class_weight': 'balanced', 'cv_macro_f1': 0.5022803912576138, 'cv_accuracy': 0.5478538283062645, 'cv_macro_precision': 0.49303552881842205, 'cv_macro_recall': 0.5501261493475361}; search_seconds=27.0
+[2026-12-29 00:40:09] Fixed-feature best OOF: acc=0.5479, macroP=0.4930, macroR=0.5501, macroF1=0.5023
+[2026-12-29 00:40:09] Fixed-feature final test: acc=0.5260, macroP=0.4302, macroR=0.4743, macroF1=0.4303; lr_iter=32; lr_seconds=0.49
+[2026-12-29 00:40:09] Fixed-feature per-class F1: Clear Reply=0.4205, Ambivalent=0.6427, Clear Non-Reply=0.2278
+[2026-12-29 00:40:33] Tokenizer loaded: BertTokenizer, vocab=30522, pad_id=0, load_seconds=0.2
+[2026-12-29 00:40:47] Pair tokenization: train=3448, test=308; seconds=14.0
+[2026-12-29 00:40:47] Tokenized length train: mean=147.4 median=192.0; truncated_at_max=2112/3448 (61.3%); test mean=166.2 truncated=227/308
+[2026-12-29 00:40:55] CrossEncoder created: trainable params=22,714,371; load_seconds=8.0; threads=8
+[2026-12-29 00:40:55] Sqrt-inverse-frequency class weights (Clear Reply, Ambivalent, Clear Non-Reply): [1.0452, 0.7506, 1.7968]
+[2026-12-29 00:41:02] Epoch 1 step 1/324 loss=1.1225 lr=1.250e-06 elapsed_epoch=6.8s
+[2026-12-29 00:45:04] Calibration (OOF-selected): multipliers=[0.9000000000000002, 1.0, 0.5]; OOF acc=0.5479->0.6180, macroF1=0.5023->0.5390
+[2026-12-29 00:45:04] Improved calibrated model final test: acc=0.6104, macroP=0.4559, macroR=0.4415, macroF1=0.4463
+[2026-12-29 00:45:04] Improved per-class F1: Clear Reply=0.4024, Ambivalent=0.7312, Clear Non-Reply=0.2051
+[2026-12-29 00:45:04] Improved confusion: [[33, 44, 2], [45, 151, 10], [7, 12, 4]]
+[2026-12-29 00:45:34] Transfer start QNLI: train=(104743, 4), validation(test-only-once)=(5463, 4), positive(entailment) train=0.500, val=0.505
+[2026-12-29 00:45:34] QNLI majority: acc=0.4946, macroF1=0.3309
+[2026-12-29 00:46:16] QNLI TF-IDF+LR: acc=0.6092, macroF1=0.6085, macroP=0.6094, macroR=0.6088, AUC=0.6463; seconds=38.7; dim=60000; lr_iter=48
+[2026-12-29 00:46:19] QNLI direct transfer original TF-IDF: acc=0.4950, macroF1=0.4421; pred positive=1020, negative=4443
+[2026-12-29 00:48:40] QNLI direct transfer original frozen-feature LR: acc=0.3736, macroF1=0.3714; pred positive=3025, pred source classes={'Clear Reply': 3025, 'Clear Non-Reply': 1625, 'Ambivalent': 813}; seconds=126.7
+[2026-12-29 00:50:56] Figures saved: fig3_confusion_matrices.png, fig4_model_comparison.png, fig5_length_oof_accuracy.png, fig6_transfer_comparison.png, fig7_runtime_terminal.png
+[2026-12-29 00:51:22] Figures saved: fig3_confusion_matrices.png, fig4_model_comparison.png, fig5_length_oof_accuracy.png, fig6_transfer_comparison.png, fig7_runtime_terminal.png

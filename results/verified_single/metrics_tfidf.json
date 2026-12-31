@@ -1,0 +1,111 @@
+{
+  "accuracy": 0.5292207792207793,
+  "macro_precision": 0.43457934026453815,
+  "macro_recall": 0.4497286504836558,
+  "macro_f1": 0.4402628575925707,
+  "weighted_f1": 0.54024049967268,
+  "per_class": {
+    "Clear Reply": {
+      "support": 79,
+      "precision": 0.23655913978494625,
+      "recall": 0.27848101265822783,
+      "f1": 0.2558139534883721
+    },
+    "Ambivalent": {
+      "support": 206,
+      "precision": 0.6968085106382979,
+      "recall": 0.6359223300970874,
+      "f1": 0.6649746192893401
+    },
+    "Clear Non-Reply": {
+      "support": 23,
+      "precision": 0.37037037037037035,
+      "recall": 0.43478260869565216,
+      "f1": 0.4
+    }
+  },
+  "confusion_matrix": [
+    [
+      22,
+      51,
+      6
+    ],
+    [
+      64,
+      131,
+      11
+    ],
+    [
+      7,
+      6,
+      10
+    ]
+  ],
+  "model": "tfidf_lr",
+  "config": {
+    "ngram": "1-2",
+    "class_weight": "balanced",
+    "C": 1.0,
+    "cv_macro_f1": 0.5068551802425675,
+    "cv_accuracy": 0.5797563805104409,
+    "cv_macro_precision": 0.5110490901249088,
+    "cv_macro_recall": 0.5044172306424172
+  },
+  "feature_dimension": 60000,
+  "train_seconds": 10.45387864112854,
+  "train_seconds_including_grid": null,
+  "lr_n_iter": 52,
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "cv_oof": {
+    "accuracy": 0.5797563805104409,
+    "macro_precision": 0.5110490901249088,
+    "macro_recall": 0.5044172306424172,
+    "macro_f1": 0.5068551802425675,
+    "weighted_f1": 0.5741608198257414,
+    "per_class": {
+      "Clear Reply": {
+        "support": 1052,
+        "precision": 0.4375678610206297,
+        "recall": 0.3830798479087453,
+        "f1": 0.40851495184997466
+      },
+      "Ambivalent": {
+        "support": 2040,
+        "precision": 0.6633027522935779,
+        "recall": 0.7088235294117647,
+        "f1": 0.6853080568720379
+      },
+      "Clear Non-Reply": {
+        "support": 356,
+        "precision": 0.4322766570605187,
+        "recall": 0.42134831460674155,
+        "f1": 0.4267425320056899
+      }
+    },
+    "confusion_matrix": [
+      [
+        403,
+        592,
+        57
+      ],
+      [
+        454,
+        1446,
+        140
+      ],
+      [
+        64,
+        142,
+        150
+      ]
+    ]
+  },
+  "train_macro_f1_resubstitution": 0.8381999706987208,
+  "data": {
+    "n_train": 3448,
+    "n_test": 308,
+    "max_chars_train_truncated": 0,
+    "separator": "[ANSWER]"
+  }
+}

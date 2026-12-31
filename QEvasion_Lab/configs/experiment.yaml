@@ -1,0 +1,56 @@
+experiment: 对话问答回避检测与跨场景迁移分析
+seed: 42
+labels: ["Clear Reply", "Ambivalent", "Clear Non-Reply"]
+source:
+  dataset: ailsntua/QEvasion
+  revision: 3afc18f0b582b3cfdb927822cff57ddc6e871f9c
+  downloaded: "2026-12-28"
+  license_note: "仅用于课程实验；数据集版权归原作者"
+text:
+  separator: "\n[ANSWER]\n"
+  tfidf_lowercase: true
+  max_chars_per_field: null   # TF-IDF uses full text; neural models use token limits below
+classical:
+  min_df: 2
+  max_features: 60000
+  sublinear_tf: true
+  C_grid: [0.5, 1.0, 2.0, 4.0]
+  ngram_grid: [[1, 1], [1, 2]]
+  class_weight_grid: [null, balanced]
+  max_iter: 2000
+  cv_folds: 5
+pretrained:
+  checkpoint: sentence-transformers/all-MiniLM-L6-v2
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  embedding_dim: 384
+  max_length: 128
+  batch_size: 64
+  feature_C_grid: [0.1, 1.0, 10.0]
+  frozen_feature_class_weight: balanced
+finetune_pilot:
+  enabled: false
+  note: "仅做CPU可行性试跑；192 token×3 epoch过慢，终止且未将任何未完成结果写入报告。最终采用冻结特征模型+OOF概率校准作为改进。"
+  max_length: 192
+  batch_size: 32
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  epochs: 3
+  dropout: 0.1
+  label_smoothing: 0.05
+  class_weight: balanced (sqrt inverse frequency)
+transfer:
+  dataset: nyu-mll/glue
+  subset: qnli
+  revision: bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c
+  label_map: {"entailment": 1, "not_entailment": 0}
+  positive_alias: "contains_answer"
+  tfidf_C: 1.0
+  tfidf_max_features: 60000
+  feature_C: 1.0
+improved:
+  method: "OOF-selected class multipliers on calibrated argmax"
+  clear_reply_grid: [0.60, 1.20, 0.05]
+  non_reply_grid: [0.40, 1.20, 0.05]
+  ambivalent_multiplier: 1.0
+  objective: "macro_f1"

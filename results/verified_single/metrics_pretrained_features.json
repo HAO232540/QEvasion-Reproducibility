@@ -1,0 +1,115 @@
+{
+  "accuracy": 0.525974025974026,
+  "macro_precision": 0.43018156048585054,
+  "macro_recall": 0.47425519144077954,
+  "macro_f1": 0.4303206421662538,
+  "weighted_f1": 0.5546890488778313,
+  "per_class": {
+    "Clear Reply": {
+      "support": 79,
+      "precision": 0.38144329896907214,
+      "recall": 0.46835443037974683,
+      "f1": 0.42045454545454547
+    },
+    "Ambivalent": {
+      "support": 206,
+      "precision": 0.7483870967741936,
+      "recall": 0.5631067961165048,
+      "f1": 0.6426592797783933
+    },
+    "Clear Non-Reply": {
+      "support": 23,
+      "precision": 0.16071428571428573,
+      "recall": 0.391304347826087,
+      "f1": 0.22784810126582278
+    }
+  },
+  "confusion_matrix": [
+    [
+      37,
+      32,
+      10
+    ],
+    [
+      53,
+      116,
+      37
+    ],
+    [
+      7,
+      7,
+      9
+    ]
+  ],
+  "model": "minilm_frozen_features_lr",
+  "config": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "cv_macro_f1": 0.5022803912576138,
+    "cv_accuracy": 0.5478538283062645,
+    "cv_macro_precision": 0.49303552881842205,
+    "cv_macro_recall": 0.5501261493475361
+  },
+  "feature_dimension": 1536,
+  "components": "normalized E(q), E(a), |E(q)-E(a)|, E(q)*E(a); 4x384=1536",
+  "max_seq_length": 128,
+  "encode_seconds": 147.0806007385254,
+  "lr_fit_seconds": 0.4906303882598877,
+  "cv_oof": {
+    "accuracy": 0.5478538283062645,
+    "macro_precision": 0.49303552881842205,
+    "macro_recall": 0.5501261493475361,
+    "macro_f1": 0.5022803912576138,
+    "weighted_f1": 0.5620807952491442,
+    "per_class": {
+      "Clear Reply": {
+        "support": 1052,
+        "precision": 0.4785276073619632,
+        "recall": 0.5190114068441065,
+        "f1": 0.49794801641586867
+      },
+      "Ambivalent": {
+        "support": 2040,
+        "precision": 0.7136591478696742,
+        "recall": 0.5583333333333333,
+        "f1": 0.6265126512651266
+      },
+      "Clear Non-Reply": {
+        "support": 356,
+        "precision": 0.2869198312236287,
+        "recall": 0.5730337078651685,
+        "f1": 0.3823805060918463
+      }
+    },
+    "confusion_matrix": [
+      [
+        546,
+        361,
+        145
+      ],
+      [
+        539,
+        1139,
+        362
+      ],
+      [
+        56,
+        96,
+        204
+      ]
+    ]
+  },
+  "lr_n_iter": 32,
+  "train_seconds": 147.57123112678528,
+  "checkpoint_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "mean_cosine_train": {
+    "Clear Reply": 0.36982953548431396,
+    "Ambivalent": 0.3162362277507782,
+    "Clear Non-Reply": 0.2606911063194275
+  },
+  "mean_cosine_test": {
+    "Clear Reply": 0.36326658725738525,
+    "Ambivalent": 0.35241609811782837,
+    "Clear Non-Reply": 0.3396654725074768
+  }
+}

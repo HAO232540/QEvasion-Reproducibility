@@ -1,0 +1,309 @@
+﻿id,source,gold,prediction,prob_Clear Reply,prob_Ambivalent,prob_Clear Non-Reply,correct,evasion_label,url
+qevasion_test_0000,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0001,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea
+qevasion_test_0002,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0003,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0004,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0005,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0006,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0007,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0008,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133
+qevasion_test_0009,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0010,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference
+qevasion_test_0011,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0012,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0013,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0014,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0015,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0016,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0017,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0018,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0019,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0020,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem
+qevasion_test_0021,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131
+qevasion_test_0022,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1
+qevasion_test_0023,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra
+qevasion_test_0024,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0025,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president
+qevasion_test_0026,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0027,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra
+qevasion_test_0028,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0029,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0030,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0
+qevasion_test_0031,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0032,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1129
+qevasion_test_0033,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0
+qevasion_test_0034,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0
+qevasion_test_0035,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0036,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0037,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0038,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-lisbon-portugal
+qevasion_test_0039,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-john-agyekum-kufuor-ghana-accra
+qevasion_test_0040,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0041,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem
+qevasion_test_0042,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0043,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0044,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113
+qevasion_test_0045,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul
+qevasion_test_0046,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131
+qevasion_test_0047,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0048,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0049,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0050,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0051,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0052,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0053,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0054,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0055,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0056,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0057,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0058,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122
+qevasion_test_0059,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0060,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133
+qevasion_test_0061,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hu-jintao-china
+qevasion_test_0062,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan
+qevasion_test_0063,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0064,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0065,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0066,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0067,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan
+qevasion_test_0068,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0069,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0070,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-meseberg-germany
+qevasion_test_0071,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0072,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0073,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0074,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0075,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0076,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0077,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0078,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1124
+qevasion_test_0079,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0080,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0081,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0082,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0083,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0
+qevasion_test_0084,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0085,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-mahmoud-abbas-the-palestinian-authority-1
+qevasion_test_0086,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund
+qevasion_test_0087,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan
+qevasion_test_0088,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan
+qevasion_test_0089,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1157
+qevasion_test_0090,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0091,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0092,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland
+qevasion_test_0093,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0
+qevasion_test_0094,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0095,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0096,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0097,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0098,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0099,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-toronto
+qevasion_test_0100,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0101,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0102,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130
+qevasion_test_0103,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland
+qevasion_test_0104,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0105,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president
+qevasion_test_0106,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0107,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0108,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0109,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0110,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou
+qevasion_test_0111,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0112,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0113,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan
+qevasion_test_0114,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0115,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london
+qevasion_test_0116,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0
+qevasion_test_0117,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0118,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0119,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0120,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0121,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0122,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0123,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0124,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq
+qevasion_test_0125,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0126,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0127,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem
+qevasion_test_0128,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0129,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp
+qevasion_test_0130,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-toronto
+qevasion_test_0131,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan
+qevasion_test_0132,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0133,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0134,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0135,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0136,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0137,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131
+qevasion_test_0138,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0139,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122
+qevasion_test_0140,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131
+qevasion_test_0141,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0142,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0143,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113
+qevasion_test_0144,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul
+qevasion_test_0145,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0146,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0147,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0148,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra
+qevasion_test_0149,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0150,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-kapolei
+qevasion_test_0151,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0152,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0153,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0154,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0155,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133
+qevasion_test_0156,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney
+qevasion_test_0157,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0158,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq
+qevasion_test_0159,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0160,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0161,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0162,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0163,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes
+qevasion_test_0164,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan
+qevasion_test_0165,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0166,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0167,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund
+qevasion_test_0168,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0169,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0170,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0171,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0172,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0173,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0174,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0175,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0176,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133
+qevasion_test_0177,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113
+qevasion_test_0178,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland
+qevasion_test_0179,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131
+qevasion_test_0180,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou
+qevasion_test_0181,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0182,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0183,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan
+qevasion_test_0184,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0185,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan
+qevasion_test_0186,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0187,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes
+qevasion_test_0188,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1129
+qevasion_test_0189,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0190,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-toomas-ilves-estonia-tallinn
+qevasion_test_0191,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president
+qevasion_test_0192,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0193,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul
+qevasion_test_0194,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0195,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130
+qevasion_test_0196,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0197,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0198,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0199,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london
+qevasion_test_0200,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0201,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0202,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland
+qevasion_test_0203,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0204,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0205,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1157
+qevasion_test_0206,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0207,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0208,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0209,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0210,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0211,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0212,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc
+qevasion_test_0213,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1108
+qevasion_test_0214,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0215,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem
+qevasion_test_0216,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund
+qevasion_test_0217,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney
+qevasion_test_0218,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0219,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference
+qevasion_test_0220,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0221,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0222,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0223,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi
+qevasion_test_0224,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc
+qevasion_test_0225,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0226,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0227,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0
+qevasion_test_0228,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0229,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0230,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130
+qevasion_test_0231,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference
+qevasion_test_0232,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0233,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0234,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0235,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0236,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0237,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0238,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan
+qevasion_test_0239,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq-1
+qevasion_test_0240,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0241,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0242,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0243,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0244,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london
+qevasion_test_0245,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0246,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0247,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0248,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0249,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0250,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0251,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0252,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0253,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london
+qevasion_test_0254,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund
+qevasion_test_0255,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0256,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem
+qevasion_test_0257,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0258,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0259,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0260,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-anders-fogh-rasmussen-denmark-crawford
+qevasion_test_0261,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0262,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes
+qevasion_test_0263,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0264,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0265,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0266,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0267,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico
+qevasion_test_0268,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq
+qevasion_test_0269,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan
+qevasion_test_0270,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4
+qevasion_test_0271,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada
+qevasion_test_0272,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1115
+qevasion_test_0273,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0274,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan
+qevasion_test_0275,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam
+qevasion_test_0276,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0
+qevasion_test_0277,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp
+qevasion_test_0278,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1
+qevasion_test_0279,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland
+qevasion_test_0280,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122
+qevasion_test_0281,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0282,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0283,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq
+qevasion_test_0284,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland
+qevasion_test_0285,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago
+qevasion_test_0286,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0
+qevasion_test_0287,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0288,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam
+qevasion_test_0289,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-port-spain
+qevasion_test_0290,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0291,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0292,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq
+qevasion_test_0293,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1108
+qevasion_test_0294,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0295,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132
+qevasion_test_0296,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan
+qevasion_test_0297,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund
+qevasion_test_0298,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135
+qevasion_test_0299,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0300,ailsntua/QEvasion,Clear Non-Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134
+qevasion_test_0301,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131
+qevasion_test_0302,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq
+qevasion_test_0303,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3
+qevasion_test_0304,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas
+qevasion_test_0305,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia
+qevasion_test_0306,ailsntua/QEvasion,Ambivalent,Ambivalent,0.0,1.0,0.0,1,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5
+qevasion_test_0307,ailsntua/QEvasion,Clear Reply,Ambivalent,0.0,1.0,0.0,0,,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago

@@ -1,0 +1,72 @@
+{
+  "accuracy": 0.6103896103896104,
+  "macro_precision": 0.45590129771715454,
+  "macro_recall": 0.4415480904011555,
+  "macro_f1": 0.4462673654488454,
+  "weighted_f1": 0.6076136825044284,
+  "per_class": {
+    "Clear Reply": {
+      "support": 79,
+      "precision": 0.38823529411764707,
+      "recall": 0.4177215189873418,
+      "f1": 0.4024390243902439
+    },
+    "Ambivalent": {
+      "support": 206,
+      "precision": 0.7294685990338164,
+      "recall": 0.7330097087378641,
+      "f1": 0.7312348668280871
+    },
+    "Clear Non-Reply": {
+      "support": 23,
+      "precision": 0.25,
+      "recall": 0.17391304347826086,
+      "f1": 0.20512820512820512
+    }
+  },
+  "confusion_matrix": [
+    [
+      33,
+      44,
+      2
+    ],
+    [
+      45,
+      151,
+      10
+    ],
+    [
+      7,
+      12,
+      4
+    ]
+  ],
+  "model": "minilm_frozen_lr_calibrated",
+  "checkpoint": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "feature_dimension": 1536,
+  "max_length": 128,
+  "base_model_config": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "solver": "lbfgs"
+  },
+  "multipliers": {
+    "Clear Reply": 0.9000000000000002,
+    "Ambivalent": 1.0,
+    "Clear Non-Reply": 0.5
+  },
+  "selection": "固定粗网格（步长0.05）在训练集5折OOF概率上最大化Macro-F1；仅选择一次后在官方测试集评估一次，不使用测试标签调参。",
+  "oof_before": {
+    "accuracy": 0.5478538283062645,
+    "macro_f1": 0.5022803912576138
+  },
+  "oof_after": {
+    "accuracy": 0.6180394431554525,
+    "macro_f1": 0.5390061374032177
+  },
+  "test_before": {
+    "accuracy": 0.525974025974026,
+    "macro_f1": 0.4303206421662538
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "strategy": "StratifiedGroupKFold by interview URL",
+  "n_splits": 5,
+  "seed": 42,
+  "folds": [
+    {
+      "fold": 0,
+      "n_train": 2714,
+      "n_valid": 734,
+      "classes_valid": [
+        227,
+        434,
+        73
+      ],
+      "unique_groups_valid": 62
+    },
+    {
+      "fold": 1,
+      "n_train": 2825,
+      "n_valid": 623,
+      "classes_valid": [
+        186,
+        381,
+        56
+      ],
+      "unique_groups_valid": 56
+    },
+    {
+      "fold": 2,
+      "n_train": 2720,
+      "n_valid": 728,
+      "classes_valid": [
+        200,
+        452,
+        76
+      ],
+      "unique_groups_valid": 55
+    },
+    {
+      "fold": 3,
+      "n_train": 2736,
+      "n_valid": 712,
+      "classes_valid": [
+        227,
+        404,
+        81
+      ],
+      "unique_groups_valid": 59
+    },
+    {
+      "fold": 4,
+      "n_train": 2797,
+      "n_valid": 651,
+      "classes_valid": [
+        212,
+        369,
+        70
+      ],
+      "unique_groups_valid": 55
+    }
+  ]
+}

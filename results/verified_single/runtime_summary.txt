@@ -1,0 +1,16 @@
+PS> python src/train_classical.py
+[00:35:58] TF-IDF best OOF: acc=0.5798, macroP=0.5110, macroR=0.5044, macroF1=0.5069
+[00:36:11] TF-IDF final test: acc=0.5292, macroP=0.4346, macroR=0.4497, macroF1=0.4403
+[00:36:11] TF-IDF per-class F1: Clear Reply=0.2558, Ambivalent=0.6650, Clear Non-Reply=0.4000
+PS> python src/train_pretrained_features.py
+[00:39:41] Encoded train/test independently: Xtrain=(3448, 1536), Xtest=(308, 1536), encode_seconds=147.1
+[00:40:09] Fixed-feature final test: acc=0.5260, macroP=0.4302, macroR=0.4743, macroF1=0.4303
+PS> python src/improve_model.py
+[00:45:04] Calibration (OOF-selected): multipliers=[0.90, 1.00, 0.50]
+[00:45:04] Improved calibrated model final test: acc=0.6104, macroP=0.4559, macroR=0.4415, macroF1=0.4463
+Improved per-class F1: Clear Reply=0.4024, Ambivalent=0.7312, Clear Non-Reply=0.2051
+PS> python src/run_transfer.py
+[00:46:16] QNLI TF-IDF+LR: acc=0.6092, macroF1=0.6085, macroP=0.6094, macroR=0.6088, AUC=0.6463
+[00:46:19] QNLI direct transfer original TF-IDF: acc=0.4950, macroF1=0.4421; pred positive=1020
+[00:48:40] QNLI direct transfer original frozen-feature LR: acc=0.3736, macroF1=0.3714
+[OK] saved: metrics_*.json / predictions*.csv / figures/*.png

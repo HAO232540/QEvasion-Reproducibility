@@ -1,0 +1,368 @@
+{
+  "Clear Reply": [
+    {
+      "token": "yes",
+      "coefficient": 2.9291818012536206
+    },
+    {
+      "token": "answer no",
+      "coefficient": 2.8026952575639887
+    },
+    {
+      "token": "answer yes",
+      "coefficient": 1.808649242049298
+    },
+    {
+      "token": "no",
+      "coefficient": 1.5529831096946276
+    },
+    {
+      "token": "answer sure",
+      "coefficient": 1.2426398623190638
+    },
+    {
+      "token": "no not",
+      "coefficient": 1.032601313575715
+    },
+    {
+      "token": "we",
+      "coefficient": 0.7190257903628192
+    },
+    {
+      "token": "answer go",
+      "coefficient": 0.7173585679720137
+    },
+    {
+      "token": "so",
+      "coefficient": 0.6994312963318342
+    },
+    {
+      "token": "did",
+      "coefficient": 0.6760150787461444
+    },
+    {
+      "token": "absolutely",
+      "coefficient": 0.6749603966129617
+    },
+    {
+      "token": "than",
+      "coefficient": 0.6731869175481249
+    },
+    {
+      "token": "follow up",
+      "coefficient": 0.6499021615405819
+    },
+    {
+      "token": "not at",
+      "coefficient": 0.6491147000577004
+    },
+    {
+      "token": "answer absolutely",
+      "coefficient": 0.6393874081969428
+    },
+    {
+      "token": "no we",
+      "coefficient": 0.6350449296187294
+    },
+    {
+      "token": "more",
+      "coefficient": 0.6334473983576987
+    },
+    {
+      "token": "no no",
+      "coefficient": 0.6288575522581497
+    },
+    {
+      "token": "come",
+      "coefficient": 0.6058723546819764
+    },
+    {
+      "token": "think",
+      "coefficient": 0.6012986025136812
+    },
+    {
+      "token": "answer do",
+      "coefficient": 0.5991633497945718
+    },
+    {
+      "token": "the answer",
+      "coefficient": 0.5986254472462521
+    },
+    {
+      "token": "don think",
+      "coefficient": 0.5969177377646754
+    },
+    {
+      "token": "deal",
+      "coefficient": 0.5870837679395394
+    },
+    {
+      "token": "we did",
+      "coefficient": 0.5830720424286157
+    },
+    {
+      "token": "more than",
+      "coefficient": 0.5746176889256448
+    },
+    {
+      "token": "am",
+      "coefficient": 0.57422878682039
+    },
+    {
+      "token": "they",
+      "coefficient": 0.5702079983366339
+    },
+    {
+      "token": "permission to",
+      "coefficient": 0.5677062932634808
+    },
+    {
+      "token": "at all",
+      "coefficient": 0.562521354620536
+    }
+  ],
+  "Ambivalent": [
+    {
+      "token": "believe",
+      "coefficient": 0.7328806962936653
+    },
+    {
+      "token": "called",
+      "coefficient": 0.7125820443453026
+    },
+    {
+      "token": "and",
+      "coefficient": 0.7113487233398424
+    },
+    {
+      "token": "call",
+      "coefficient": 0.6725492615456011
+    },
+    {
+      "token": "this",
+      "coefficient": 0.6402620696425145
+    },
+    {
+      "token": "of all",
+      "coefficient": 0.6369240301365137
+    },
+    {
+      "token": "do you",
+      "coefficient": 0.6266514406466754
+    },
+    {
+      "token": "political",
+      "coefficient": 0.6164134148137291
+    },
+    {
+      "token": "great",
+      "coefficient": 0.6113633588515188
+    },
+    {
+      "token": "if you",
+      "coefficient": 0.6086118973489721
+    },
+    {
+      "token": "country",
+      "coefficient": 0.5977989314483412
+    },
+    {
+      "token": "of that",
+      "coefficient": 0.5949841199994951
+    },
+    {
+      "token": "answer okay",
+      "coefficient": 0.5898731549429459
+    },
+    {
+      "token": "answer well",
+      "coefficient": 0.5754205628319885
+    },
+    {
+      "token": "sir",
+      "coefficient": 0.5714397157446606
+    },
+    {
+      "token": "yes please",
+      "coefficient": 0.5574376881017905
+    },
+    {
+      "token": "trade",
+      "coefficient": 0.554681698491393
+    },
+    {
+      "token": "that the",
+      "coefficient": 0.5540592459868152
+    },
+    {
+      "token": "syria",
+      "coefficient": 0.5535031884138206
+    },
+    {
+      "token": "first",
+      "coefficient": 0.5474672108199434
+    },
+    {
+      "token": "made",
+      "coefficient": 0.547172170218823
+    },
+    {
+      "token": "only",
+      "coefficient": 0.5459312643892777
+    },
+    {
+      "token": "president of",
+      "coefficient": 0.5254842334716332
+    },
+    {
+      "token": "states",
+      "coefficient": 0.5203272667556688
+    },
+    {
+      "token": "leave",
+      "coefficient": 0.5191702646628524
+    },
+    {
+      "token": "sir answer",
+      "coefficient": 0.519165751790268
+    },
+    {
+      "token": "confidence",
+      "coefficient": 0.5188715030037239
+    },
+    {
+      "token": "first of",
+      "coefficient": 0.5122465472867959
+    },
+    {
+      "token": "care",
+      "coefficient": 0.5026130070422722
+    },
+    {
+      "token": "happened",
+      "coefficient": 0.5022271836625446
+    }
+  ],
+  "Clear Non-Reply": [
+    {
+      "token": "don know",
+      "coefficient": 2.462653335921087
+    },
+    {
+      "token": "answer don",
+      "coefficient": 1.7985909375887186
+    },
+    {
+      "token": "don",
+      "coefficient": 1.726230190506579
+    },
+    {
+      "token": "question",
+      "coefficient": 1.4889841007242697
+    },
+    {
+      "token": "you",
+      "coefficient": 1.2196646061288428
+    },
+    {
+      "token": "answer",
+      "coefficient": 1.1637596902654053
+    },
+    {
+      "token": "what",
+      "coefficient": 1.1287221191143482
+    },
+    {
+      "token": "to comment",
+      "coefficient": 1.074268319592171
+    },
+    {
+      "token": "not be",
+      "coefficient": 1.0601976673404583
+    },
+    {
+      "token": "know",
+      "coefficient": 1.0535892870434098
+    },
+    {
+      "token": "answer that",
+      "coefficient": 1.0508010707107942
+    },
+    {
+      "token": "transcript",
+      "coefficient": 1.0294382218763847
+    },
+    {
+      "token": "talk about",
+      "coefficient": 1.024971483161429
+    },
+    {
+      "token": "questions",
+      "coefficient": 0.9915795283797745
+    },
+    {
+      "token": "not going",
+      "coefficient": 0.9736774697498334
+    },
+    {
+      "token": "comment on",
+      "coefficient": 0.9517092788211785
+    },
+    {
+      "token": "answer you",
+      "coefficient": 0.9386353130318491
+    },
+    {
+      "token": "answer sorry",
+      "coefficient": 0.9356195645818433
+    },
+    {
+      "token": "hear",
+      "coefficient": 0.9329900784449568
+    },
+    {
+      "token": "you talking",
+      "coefficient": 0.9212615442375621
+    },
+    {
+      "token": "answer say",
+      "coefficient": 0.9028418326692903
+    },
+    {
+      "token": "to",
+      "coefficient": 0.8941865980102863
+    },
+    {
+      "token": "good question",
+      "coefficient": 0.8879640174984359
+    },
+    {
+      "token": "comment",
+      "coefficient": 0.8823979544931512
+    },
+    {
+      "token": "answer won",
+      "coefficient": 0.8719912833722285
+    },
+    {
+      "token": "on that",
+      "coefficient": 0.8661265661440144
+    },
+    {
+      "token": "hear him",
+      "coefficient": 0.8246771982287756
+    },
+    {
+      "token": "the what",
+      "coefficient": 0.8245790463761417
+    },
+    {
+      "token": "ask them",
+      "coefficient": 0.8162654152534682
+    },
+    {
+      "token": "wish",
+      "coefficient": 0.8159175236876696
+    }
+  ]
+}

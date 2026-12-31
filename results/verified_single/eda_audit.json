@@ -1,0 +1,326 @@
+{
+  "train": {
+    "rows": 3448,
+    "columns": 20,
+    "columns_detail": {
+      "title": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "date": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "president": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "url": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "question_order": {
+        "dtype": "int64",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "interview_question": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "interview_answer": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "gpt3.5_summary": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "gpt3.5_prediction": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "question": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "annotator_id": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "annotator1": {
+        "dtype": "str",
+        "missing": 3448,
+        "empty_string": 3448
+      },
+      "annotator2": {
+        "dtype": "str",
+        "missing": 3448,
+        "empty_string": 3448
+      },
+      "annotator3": {
+        "dtype": "str",
+        "missing": 3448,
+        "empty_string": 3448
+      },
+      "inaudible": {
+        "dtype": "bool",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "multiple_questions": {
+        "dtype": "bool",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "affirmative_questions": {
+        "dtype": "bool",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "index": {
+        "dtype": "int64",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "clarity_label": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "evasion_label": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      }
+    },
+    "essential_fields_missing_samples": 0,
+    "exact_duplicate_rows": 0,
+    "duplicate_question": 62,
+    "duplicate_qa_pair": 58,
+    "clarity_counts": {
+      "Clear Reply": 1052,
+      "Ambivalent": 2040,
+      "Clear Non-Reply": 356
+    },
+    "evasion_counts": {
+      "Explicit": 1052,
+      "Dodging": 706,
+      "Implicit": 488,
+      "General": 386,
+      "Deflection": 381,
+      "Declining to answer": 145,
+      "Claims ignorance": 119,
+      "Clarification": 92,
+      "Partial/half-answer": 79
+    },
+    "question_chars": {
+      "mean": 84.49651972157773,
+      "std": 51.866675275461404,
+      "median": 74.0,
+      "min": 3,
+      "max": 464
+    },
+    "answer_chars": {
+      "mean": 1663.320475638051,
+      "std": 1733.3440257816437,
+      "median": 1155.5,
+      "min": 3,
+      "max": 12102
+    },
+    "question_words": {
+      "mean": 14.462006960556845
+    },
+    "answer_words": {
+      "mean": 293.57221577726216
+    }
+  },
+  "test": {
+    "rows": 308,
+    "columns": 20,
+    "columns_detail": {
+      "title": {
+        "dtype": "str",
+        "missing": 308,
+        "empty_string": 308
+      },
+      "date": {
+        "dtype": "str",
+        "missing": 308,
+        "empty_string": 308
+      },
+      "president": {
+        "dtype": "str",
+        "missing": 308,
+        "empty_string": 308
+      },
+      "url": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "question_order": {
+        "dtype": "int64",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "interview_question": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "interview_answer": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "gpt3.5_summary": {
+        "dtype": "str",
+        "missing": 308,
+        "empty_string": 308
+      },
+      "gpt3.5_prediction": {
+        "dtype": "str",
+        "missing": 308,
+        "empty_string": 308
+      },
+      "question": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "annotator_id": {
+        "dtype": "str",
+        "missing": 308,
+        "empty_string": 308
+      },
+      "annotator1": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "annotator2": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "annotator3": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "inaudible": {
+        "dtype": "bool",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "multiple_questions": {
+        "dtype": "bool",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "affirmative_questions": {
+        "dtype": "bool",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "index": {
+        "dtype": "int64",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "clarity_label": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 0
+      },
+      "evasion_label": {
+        "dtype": "str",
+        "missing": 0,
+        "empty_string": 308
+      }
+    },
+    "essential_fields_missing_samples": 0,
+    "exact_duplicate_rows": 0,
+    "duplicate_question": 0,
+    "duplicate_qa_pair": 0,
+    "clarity_counts": {
+      "Clear Reply": 79,
+      "Ambivalent": 206,
+      "Clear Non-Reply": 23
+    },
+    "evasion_counts": {
+      "": 308
+    },
+    "question_chars": {
+      "mean": 88.48376623376623,
+      "std": 51.641047444925235,
+      "median": 77.5,
+      "min": 12,
+      "max": 379
+    },
+    "answer_chars": {
+      "mean": 1856.2532467532467,
+      "std": 1458.6956940498546,
+      "median": 1644.5,
+      "min": 3,
+      "max": 7339
+    },
+    "question_words": {
+      "mean": 15.25974025974026
+    },
+    "answer_words": {
+      "mean": 326.3084415584416
+    }
+  },
+  "overlap": {
+    "train_test_question_exact": 2,
+    "train_test_qa_pair_exact": 0,
+    "train_test_url_exact": 39,
+    "train_urls_missing": 0,
+    "test_urls_missing": 0,
+    "train_titles_missing": 0,
+    "test_titles_missing": 308,
+    "train_presidents_missing": 0,
+    "test_presidents_missing": 308
+  },
+  "notes": [
+    "Missing-sample in Table 1 counts essential modeling fields (question, answer, clarity_label, evasion_label), not optional metadata.",
+    "Official test has metadata columns title/date/president/gpt*/annotator* stripped; these are not modeling inputs.",
+    "Lengths use Python len() on raw trimmed-untouched strings, in Unicode characters, before any truncation."
+  ],
+  "group_summary": {
+    "presidents": {
+      "Donald J. Trump": 1325,
+      "Barack Obama": 1010,
+      "George W. Bush": 714,
+      "Joseph R. Biden": 399
+    },
+    "n_titles": 175,
+    "title_max": 1626,
+    "title_median": 7.0,
+    "title_top10": {
+      "The President's News Conference": 1626,
+      "The President's News Conference in Washington, D.C.": 117,
+      "The President's News Conference in Hanoi, Vietnam": 72,
+      "The President's News Conference on Sentosa Island, Singapore": 70,
+      "The President's News Conference in Brussels, Belgium": 46,
+      "The President's News Conference in New York City": 46,
+      "The President's News Conference in Bedminster, New Jersey": 45,
+      "The President's News Conference in Osaka, Japan": 45,
+      "The President's News Conference in New Delhi, India": 36,
+      "The President's News Conference With President Andrzej Duda of Poland": 35
+    },
+    "titles_lt5": 48
+  }
+}

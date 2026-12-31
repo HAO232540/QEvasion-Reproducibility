@@ -1,0 +1,423 @@
+{
+  "note": "分组与长度分析仅使用训练集上的5折OOF预测。官方测试集缺president/title，且evasion_label为空，因此不用于这些分组。OOF模型选择使用同一批样本，属于探索性诊断，不能当作独立测试。",
+  "by_president": [
+    {
+      "name": "Barack Obama",
+      "n": 1010,
+      "accuracy": 0.6594059405940594,
+      "macro_f1": 0.5140766103052358,
+      "tfidf_accuracy": 0.6564356435643565,
+      "frozen_accuracy": 0.5831683168316831,
+      "improved_accuracy": 0.6594059405940594
+    },
+    {
+      "name": "Donald J. Trump",
+      "n": 1325,
+      "accuracy": 0.6196226415094339,
+      "macro_f1": 0.568295748964152,
+      "tfidf_accuracy": 0.5773584905660377,
+      "frozen_accuracy": 0.539622641509434,
+      "improved_accuracy": 0.6196226415094339
+    },
+    {
+      "name": "George W. Bush",
+      "n": 714,
+      "accuracy": 0.5868347338935574,
+      "macro_f1": 0.510540853769529,
+      "tfidf_accuracy": 0.5154061624649859,
+      "frozen_accuracy": 0.5364145658263305,
+      "improved_accuracy": 0.5868347338935574
+    },
+    {
+      "name": "Joseph R. Biden",
+      "n": 399,
+      "accuracy": 0.5639097744360902,
+      "macro_f1": 0.47334866492545347,
+      "tfidf_accuracy": 0.5087719298245614,
+      "frozen_accuracy": 0.506265664160401,
+      "improved_accuracy": 0.5639097744360902
+    }
+  ],
+  "by_title": [
+    {
+      "name": "The President's News Conference",
+      "n": 1626,
+      "accuracy": 0.6242312423124231,
+      "macro_f1": 0.5557597797634977,
+      "tfidf_accuracy": 0.5805658056580566,
+      "frozen_accuracy": 0.540590405904059,
+      "improved_accuracy": 0.6242312423124231
+    },
+    {
+      "name": "The President's News Conference in Washington, D.C.",
+      "n": 117,
+      "accuracy": 0.5897435897435898,
+      "macro_f1": 0.5531253597329343,
+      "tfidf_accuracy": 0.5128205128205128,
+      "frozen_accuracy": 0.5213675213675214,
+      "improved_accuracy": 0.5897435897435898
+    },
+    {
+      "name": "The President's News Conference in Hanoi, Vietnam",
+      "n": 72,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6234443913066582,
+      "tfidf_accuracy": 0.5555555555555556,
+      "frozen_accuracy": 0.5833333333333334,
+      "improved_accuracy": 0.6666666666666666
+    },
+    {
+      "name": "The President's News Conference on Sentosa Island, Singapore",
+      "n": 70,
+      "accuracy": 0.5142857142857142,
+      "macro_f1": 0.4168520080783291,
+      "tfidf_accuracy": 0.5285714285714286,
+      "frozen_accuracy": 0.5428571428571428,
+      "improved_accuracy": 0.5142857142857142
+    },
+    {
+      "name": "The President's News Conference in Brussels, Belgium",
+      "n": 46,
+      "accuracy": 0.5434782608695652,
+      "macro_f1": 0.3932002956393201,
+      "tfidf_accuracy": 0.4782608695652174,
+      "frozen_accuracy": 0.5217391304347826,
+      "improved_accuracy": 0.5434782608695652
+    },
+    {
+      "name": "The President's News Conference in New York City",
+      "n": 46,
+      "accuracy": 0.5652173913043478,
+      "macro_f1": 0.48888888888888893,
+      "tfidf_accuracy": 0.5,
+      "frozen_accuracy": 0.391304347826087,
+      "improved_accuracy": 0.5652173913043478
+    },
+    {
+      "name": "The President's News Conference in Bedminster, New Jersey",
+      "n": 45,
+      "accuracy": 0.6,
+      "macro_f1": 0.5236467236467236,
+      "tfidf_accuracy": 0.6666666666666666,
+      "frozen_accuracy": 0.5333333333333333,
+      "improved_accuracy": 0.6
+    },
+    {
+      "name": "The President's News Conference in Osaka, Japan",
+      "n": 45,
+      "accuracy": 0.7111111111111111,
+      "macro_f1": 0.6342592592592592,
+      "tfidf_accuracy": 0.7555555555555555,
+      "frozen_accuracy": 0.6666666666666666,
+      "improved_accuracy": 0.7111111111111111
+    },
+    {
+      "name": "The President's News Conference in New Delhi, India",
+      "n": 36,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.4341880341880342,
+      "tfidf_accuracy": 0.6388888888888888,
+      "frozen_accuracy": 0.6944444444444444,
+      "improved_accuracy": 0.6666666666666666
+    },
+    {
+      "name": "The President's News Conference With President Andrzej Duda of Poland",
+      "n": 35,
+      "accuracy": 0.6,
+      "macro_f1": 0.7094017094017094,
+      "tfidf_accuracy": 0.6285714285714286,
+      "frozen_accuracy": 0.45714285714285713,
+      "improved_accuracy": 0.6
+    },
+    {
+      "name": "The President's News Conference With President Emmanuel Macron of France in Biarritz, France",
+      "n": 34,
+      "accuracy": 0.6764705882352942,
+      "macro_f1": 0.673015873015873,
+      "tfidf_accuracy": 0.5882352941176471,
+      "frozen_accuracy": 0.5882352941176471,
+      "improved_accuracy": 0.6764705882352942
+    },
+    {
+      "name": "The President's News Conference With Senate Majority Leader A. Mitchell McConnell",
+      "n": 24,
+      "accuracy": 0.5833333333333334,
+      "macro_f1": 0.3074074074074074,
+      "tfidf_accuracy": 0.625,
+      "frozen_accuracy": 0.5833333333333334,
+      "improved_accuracy": 0.5833333333333334
+    },
+    {
+      "name": "The President's News Conference in Davos, Switzerland",
+      "n": 24,
+      "accuracy": 0.75,
+      "macro_f1": 0.7481481481481481,
+      "tfidf_accuracy": 0.5416666666666666,
+      "frozen_accuracy": 0.625,
+      "improved_accuracy": 0.75
+    },
+    {
+      "name": "The President's News Conference With President Emmanuel Macron of France",
+      "n": 22,
+      "accuracy": 0.5909090909090909,
+      "macro_f1": 0.37142857142857144,
+      "tfidf_accuracy": 0.7272727272727273,
+      "frozen_accuracy": 0.5454545454545454,
+      "improved_accuracy": 0.5909090909090909
+    },
+    {
+      "name": "The President's News Conference With President Jair Messias Bolsonaro of Brazil",
+      "n": 22,
+      "accuracy": 0.5909090909090909,
+      "macro_f1": 0.3577712609970674,
+      "tfidf_accuracy": 0.3181818181818182,
+      "frozen_accuracy": 0.6363636363636364,
+      "improved_accuracy": 0.5909090909090909
+    },
+    {
+      "name": "The President's News Conference in Geneva, Switzerland",
+      "n": 22,
+      "accuracy": 0.7272727272727273,
+      "macro_f1": 0.7857142857142857,
+      "tfidf_accuracy": 0.6363636363636364,
+      "frozen_accuracy": 0.6818181818181818,
+      "improved_accuracy": 0.7272727272727273
+    },
+    {
+      "name": "The President's News Conference With Chancellor Angela Merkel of Germany",
+      "n": 21,
+      "accuracy": 0.5714285714285714,
+      "macro_f1": 0.305050505050505,
+      "tfidf_accuracy": 0.6666666666666666,
+      "frozen_accuracy": 0.38095238095238093,
+      "improved_accuracy": 0.5714285714285714
+    },
+    {
+      "name": "The President's News Conference With Prime Minister Tony Blair of the United Kingdom",
+      "n": 21,
+      "accuracy": 0.7142857142857143,
+      "macro_f1": 0.48888888888888893,
+      "tfidf_accuracy": 0.7619047619047619,
+      "frozen_accuracy": 0.6666666666666666,
+      "improved_accuracy": 0.7142857142857143
+    },
+    {
+      "name": "The President's News Conference With Chancellor Angela Merkel of Germany in Berlin, Germany",
+      "n": 20,
+      "accuracy": 0.85,
+      "macro_f1": 0.30630630630630634,
+      "tfidf_accuracy": 0.9,
+      "frozen_accuracy": 0.7,
+      "improved_accuracy": 0.85
+    },
+    {
+      "name": "The President's News Conference With Prime Minister Shinzo Abe of Japan in Tokyo, Japan",
+      "n": 20,
+      "accuracy": 0.95,
+      "macro_f1": 0.9232323232323232,
+      "tfidf_accuracy": 0.95,
+      "frozen_accuracy": 0.7,
+      "improved_accuracy": 0.95
+    }
+  ],
+  "length_edges_train_chars": [
+    3.0,
+    309.0,
+    1155.5,
+    2495.0,
+    12102.0
+  ],
+  "by_answer_length_quartile": [
+    {
+      "name": "Q1 最短",
+      "n": 864,
+      "accuracy": 0.5902777777777778,
+      "macro_f1": 0.5884430265358676,
+      "tfidf_accuracy": 0.5081018518518519,
+      "frozen_accuracy": 0.47685185185185186,
+      "improved_accuracy": 0.5902777777777778,
+      "min_chars": 3,
+      "max_chars": 309
+    },
+    {
+      "name": "Q2",
+      "n": 860,
+      "accuracy": 0.5953488372093023,
+      "macro_f1": 0.41714888285911583,
+      "tfidf_accuracy": 0.5465116279069767,
+      "frozen_accuracy": 0.5465116279069767,
+      "improved_accuracy": 0.5953488372093023,
+      "min_chars": 310,
+      "max_chars": 1154
+    },
+    {
+      "name": "Q3",
+      "n": 863,
+      "accuracy": 0.6187717265353418,
+      "macro_f1": 0.38660440228465287,
+      "tfidf_accuracy": 0.593279258400927,
+      "frozen_accuracy": 0.5573580533024334,
+      "improved_accuracy": 0.6187717265353418,
+      "min_chars": 1157,
+      "max_chars": 2495
+    },
+    {
+      "name": "Q4 最长",
+      "n": 861,
+      "accuracy": 0.667828106852497,
+      "macro_f1": 0.3819353101803777,
+      "tfidf_accuracy": 0.6713124274099884,
+      "frozen_accuracy": 0.610917537746806,
+      "improved_accuracy": 0.667828106852497,
+      "min_chars": 2498,
+      "max_chars": 12102
+    }
+  ],
+  "by_evasion_label": [
+    {
+      "name": "Explicit",
+      "n": 1052,
+      "accuracy": 0.5199619771863118,
+      "macro_f1": 0.2280592036689598,
+      "tfidf_accuracy": 0.3830798479087453,
+      "frozen_accuracy": 0.5190114068441065,
+      "improved_accuracy": 0.5199619771863118,
+      "raw_clarity": {
+        "Clear Reply": 1052
+      }
+    },
+    {
+      "name": "Dodging",
+      "n": 706,
+      "accuracy": 0.7124645892351275,
+      "macro_f1": 0.2773642128480838,
+      "tfidf_accuracy": 0.6118980169971672,
+      "frozen_accuracy": 0.5297450424929179,
+      "improved_accuracy": 0.7124645892351275,
+      "raw_clarity": {
+        "Ambivalent": 706
+      }
+    },
+    {
+      "name": "Implicit",
+      "n": 488,
+      "accuracy": 0.6967213114754098,
+      "macro_f1": 0.27375201288244766,
+      "tfidf_accuracy": 0.7520491803278688,
+      "frozen_accuracy": 0.5286885245901639,
+      "improved_accuracy": 0.6967213114754098,
+      "raw_clarity": {
+        "Ambivalent": 488
+      }
+    },
+    {
+      "name": "General",
+      "n": 386,
+      "accuracy": 0.7202072538860104,
+      "macro_f1": 0.2791164658634538,
+      "tfidf_accuracy": 0.7487046632124352,
+      "frozen_accuracy": 0.5880829015544041,
+      "improved_accuracy": 0.7202072538860104,
+      "raw_clarity": {
+        "Ambivalent": 386
+      }
+    },
+    {
+      "name": "Deflection",
+      "n": 381,
+      "accuracy": 0.7664041994750657,
+      "macro_f1": 0.2892521050024765,
+      "tfidf_accuracy": 0.7795275590551181,
+      "frozen_accuracy": 0.6246719160104987,
+      "improved_accuracy": 0.7664041994750657,
+      "raw_clarity": {
+        "Ambivalent": 381
+      }
+    },
+    {
+      "name": "Declining to answer",
+      "n": 145,
+      "accuracy": 0.3448275862068966,
+      "macro_f1": 0.17094017094017092,
+      "tfidf_accuracy": 0.41379310344827586,
+      "frozen_accuracy": 0.5586206896551724,
+      "improved_accuracy": 0.3448275862068966,
+      "raw_clarity": {
+        "Clear Non-Reply": 145
+      }
+    },
+    {
+      "name": "Claims ignorance",
+      "n": 119,
+      "accuracy": 0.20168067226890757,
+      "macro_f1": 0.11188811188811189,
+      "tfidf_accuracy": 0.29411764705882354,
+      "frozen_accuracy": 0.5210084033613446,
+      "improved_accuracy": 0.20168067226890757,
+      "raw_clarity": {
+        "Clear Non-Reply": 119
+      }
+    },
+    {
+      "name": "Clarification",
+      "n": 92,
+      "accuracy": 0.4673913043478261,
+      "macro_f1": 0.2123456790123457,
+      "tfidf_accuracy": 0.5978260869565217,
+      "frozen_accuracy": 0.6630434782608695,
+      "improved_accuracy": 0.4673913043478261,
+      "raw_clarity": {
+        "Clear Non-Reply": 92
+      }
+    },
+    {
+      "name": "Partial/half-answer",
+      "n": 79,
+      "accuracy": 0.6835443037974683,
+      "macro_f1": 0.2706766917293233,
+      "tfidf_accuracy": 0.7721518987341772,
+      "frozen_accuracy": 0.5316455696202531,
+      "improved_accuracy": 0.6835443037974683,
+      "raw_clarity": {
+        "Ambivalent": 79
+      }
+    }
+  ],
+  "improved_by_gold": [
+    {
+      "gold": "Clear Reply",
+      "n": 1052,
+      "recall_improved": 0.5199619771863118,
+      "recall_frozen": 0.5190114068441065,
+      "accuracy_overall_within_gold": 0.5199619771863118
+    },
+    {
+      "gold": "Ambivalent",
+      "n": 2040,
+      "recall_improved": 0.7191176470588235,
+      "recall_frozen": 0.5583333333333333,
+      "accuracy_overall_within_gold": 0.7191176470588235
+    },
+    {
+      "gold": "Clear Non-Reply",
+      "n": 356,
+      "recall_improved": 0.32865168539325845,
+      "recall_frozen": 0.5730337078651685,
+      "accuracy_overall_within_gold": 0.32865168539325845
+    }
+  ],
+  "correctness_by_length_spearman": {
+    "tfidf": {
+      "rho": 0.12759740447061346,
+      "p_value": 5.455916688504036e-14
+    },
+    "frozen": {
+      "rho": 0.08999352799950819,
+      "p_value": 1.2018291491660804e-07
+    },
+    "improved": {
+      "rho": 0.058014515330172024,
+      "p_value": 0.0006538603953411742
+    }
+  }
+}

@@ -1,0 +1,11 @@
+train.annotator1: missing=3448, empty=3448
+train.annotator2: missing=3448, empty=3448
+train.annotator3: missing=3448, empty=3448
+test.title: missing=308, empty=308
+test.date: missing=308, empty=308
+test.president: missing=308, empty=308
+test.gpt3.5_summary: missing=308, empty=308
+test.gpt3.5_prediction: missing=308, empty=308
+test.annotator_id: missing=308, empty=308
+test.evasion_label: missing=0, empty=308
+overlap: {'train_test_question_exact': 2, 'train_test_qa_pair_exact': 0, 'train_test_url_exact': 39, 'train_urls_missing': 0, 'test_urls_missing': 0, 'train_titles_missing': 0, 'test_titles_missing': 308, 'train_presidents_missing': 0, 'test_presidents_missing': 308}

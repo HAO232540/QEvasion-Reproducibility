@@ -1,0 +1,33 @@
+{
+  "vectorizer": {
+    "lowercase": true,
+    "min_df": 2,
+    "max_features": 60000,
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      2
+    ]
+  },
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "solver": "lbfgs"
+  },
+  "seed_list": [
+    42,
+    137,
+    2026
+  ],
+  "fractions": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "validation_n": 5463,
+  "sampling": "StratifiedShuffleSplit on official QNLI train labels",
+  "evaluation": "official QNLI validation; never fitted or used for sampling"
+}

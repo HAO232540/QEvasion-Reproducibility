@@ -1,0 +1,37 @@
+{
+  "accuracy": 0.49496613582280796,
+  "macro_precision": 0.4972829037084111,
+  "macro_recall": 0.4983494459012078,
+  "macro_f1": 0.4420773529908761,
+  "weighted_f1": 0.44022215787370367,
+  "per_class": {
+    "not_contains_answer": {
+      "support": 2702,
+      "precision": 0.49358541525995947,
+      "recall": 0.811621021465581,
+      "f1": 0.6138558432470259
+    },
+    "contains_answer": {
+      "support": 2761,
+      "precision": 0.5009803921568627,
+      "recall": 0.18507787033683448,
+      "f1": 0.27029886273472625
+    }
+  },
+  "confusion_matrix": [
+    [
+      2193,
+      509
+    ],
+    [
+      2250,
+      511
+    ]
+  ],
+  "pred_positive": 1020,
+  "pred_negative": 4443,
+  "roc_auc_contains_answer": 0.49597646021793995,
+  "model": "direct_tfidf_from_qevasion",
+  "mapping": "Clear Reply -> contains_answer; Ambivalent/Clear Non-Reply -> not_contains_answer",
+  "train_seconds": 0.0
+}

@@ -1,0 +1,15 @@
+# Python 3.12.14, Windows 11, CPU-only reproduction
+# Torch CPU wheel: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+pandas==3.0.1
+scikit-learn==1.7.2
+scipy==1.16.3
+matplotlib==3.10.8
+seaborn==0.13.2
+joblib==1.5.3
+pyarrow==22.0.0
+torch==2.6.0+cpu
+transformers==5.27.1
+sentence-transformers==6.3.0
+Pillow==12.3.0
+PyYAML==6.0.5
